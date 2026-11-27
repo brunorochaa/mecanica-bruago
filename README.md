@@ -1,5 +1,7 @@
 # Mecânica Bruago
 
+**Português** · [English](README.en.md)
+
 Sistema web de uma oficina mecânica, com cadastro de clientes e de serviços e uma vitrine de produtos. Projeto final da disciplina Web 2 do Curso Técnico em Informática da QI, feito por Bruno Rocha e Thiago Dias e modernizado em 2026.
 
 ![Página inicial com o painel](docs/imagens/inicio.png)
