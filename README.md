@@ -14,22 +14,6 @@ Sistema web de uma oficina mecânica, com cadastro de clientes e de serviços e 
 - **Formulários:** máscaras de telefone, CEP e placa e, ao digitar o CEP, o endereço aparece como dica (consulta a API pública [ViaCEP](https://viacep.com.br) pelo navegador; o endereço não é gravado, só o CEP).
 - **Tema claro e escuro:** botão na barra superior; segue o tema do sistema na primeira visita e lembra a escolha. Também aceita `?tema=claro` ou `?tema=escuro` na URL.
 
-### Telas
-
-| Serviços (claro) | Clientes (escuro) |
-| --- | --- |
-| ![Lista de serviços](docs/imagens/servicos.png) | ![Lista de clientes no tema escuro](docs/imagens/clientes-escuro.png) |
-
-| Formulário | Celular |
-| --- | --- |
-| ![Formulário de cliente](docs/imagens/formulario.png) | ![Lista de serviços no celular](docs/imagens/celular.png) |
-
-| Loja de produtos | Página do produto |
-| --- | --- |
-| ![Vitrine de produtos com opções e promoções](docs/imagens/produtos.png) | ![Página de um produto](docs/imagens/produto.png) |
-
-![Carrinho com resumo do pedido](docs/imagens/carrinho.png)
-
 ## Tecnologias
 
 - PHP 8.2 ou mais recente (testado no 8.5), sem framework
